@@ -1,0 +1,4 @@
+langchain-upstage==0.6.0
+llama-parse==0.6.46
+pymupdf==1.26.3
+psutil==7.0.0
